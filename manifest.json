@@ -1,0 +1,8 @@
+{
+  "name": "JAZMINE Fashion Store",
+  "short_name": "JAZMINE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#24221f"
+}

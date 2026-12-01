@@ -1,0 +1,1 @@
+document.getElementById("tracking-form").addEventListener("submit",e=>{e.preventDefault();document.getElementById("tracking-result").textContent="Order tracking is unavailable until the authenticated orders API is configured.";});

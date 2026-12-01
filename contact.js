@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{document.getElementById("contact-form").addEventListener("submit",async e=>{e.preventDefault();const status=document.getElementById("contact-status");status.textContent="Demo only: connect POST /api/contact to securely save and route inquiries before launch.";e.target.reset();});});

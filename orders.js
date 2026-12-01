@@ -1,0 +1,2 @@
+// Protect all order reads with customer verification or admin authentication.
+export default async function handler(req,res){return res.status(501).json({error:"Orders API is not configured. Add persistent storage, validation and authentication first."});}

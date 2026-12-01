@@ -1,0 +1,21 @@
+{
+  "products": [
+    {
+      "id": "jz-001",
+      "name": "Everyday Linen Shirt",
+      "category": "Clothing",
+      "price": 899,
+      "stock": 12,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Ivory",
+        "Olive"
+      ],
+      "status": "active"
+    }
+  ]
+}
